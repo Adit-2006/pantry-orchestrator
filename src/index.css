@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #10b981; /* emerald-500 */
+  --color-primary-dark: #059669; /* emerald-600 */
+  
+  --color-danger: #ef4444; /* red-500 */
+  --color-warning: #eab308; /* yellow-500 */
+  --color-success: #22c55e; /* green-500 */
+}
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+}
